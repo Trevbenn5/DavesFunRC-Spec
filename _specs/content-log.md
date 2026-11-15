@@ -72,3 +72,11 @@ sub-bullets under one entry.
   still in development, and the planned visit to the VARMS outdoor
   flying club. Same heading and paragraph structure, no behavioural
   change.
+
+## 2026-11-15
+
+- Added the Bronco OV-10 foam cutting pattern to the Read section:
+  `src/assets/read/Bronco Pattern.pdf` plus a matching
+  `src/assets/read/Bronco Pattern.jpg` thumbnail (the cover image of the
+  linked YouTube build video). Picked up automatically by the existing
+  Read article glob; no code change.
