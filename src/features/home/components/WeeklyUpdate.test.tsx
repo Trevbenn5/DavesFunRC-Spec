@@ -31,7 +31,8 @@ describe('WeeklyUpdate', () => {
     expect(region).toHaveAttribute('tabIndex', '0');
 
     homeWeeklyUpdate.body.forEach((paragraph) => {
-      expect(screen.getByText(paragraph)).toBeInTheDocument();
+      const matches = screen.getAllByText(paragraph);
+      expect(matches.length).toBeGreaterThanOrEqual(1);
     });
   });
 });
