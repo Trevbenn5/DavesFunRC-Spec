@@ -1,5 +1,15 @@
 # What's Dave working on this week?
 
+2/12/2026
+
+I’ve now made some significant progress with my all 3D-printed Lark, camera plane!  After disappointing indoor testing last week, I’ve done successful park flying tests with my latest wing, after adding some dihedral.  This week I plan to test it indoors and finalise the plane and make the design available on cults3.com.
+
+I’ve also done some testing with an experiment low speed, high lifting wing, based on a Nasa designed aerofoil.  I’ve built a whole new Lark based on this wing and plan to test it this week as well.
+
+I now have a Zorro 4-in-1 multi-protocol transmitter, which I intend to use for my out door planes.  I’ve been learning how to set this up and have onboarded most of my larger planes.  I’ve tested it in the park with my little F949 rc plane and it works fine.  Unfortunately the 18350 batteries that I ordered for it were the 40mm version, with a USB socket, not the 35mm ones the TX required.  So I’m running it on a 2S LIPO until my new batteries arrive.
+
+That’s it for this week - happy flying!
+
 23/11/2026
 
 After a mind-blowing trip to China, I’m now getting back into finishing my Lark camera plane with the 3D printed wings.  I’ve been experimenting with spiral vase mode and getting this plane lighter and lighter.  Testing indoors and outdoors has been very promising.  Once I’ve found the optimal settings and ironed out all the bugs, this design will become available on cults3d.com.
