@@ -4,6 +4,13 @@ Record of Content fast-path edits (per `CLAUDE.md`'s Content fast path).
 Each entry is a dated bullet; multiple edits made together are grouped as
 sub-bullets under one entry.
 
+## 2026-12-08
+
+- Rewrote the weekly update body text in `src/data/home-weekly-update.md`
+  (Home Page Weekly Update feature) — added the 8/12/2026 update and
+  preserved the 2/12/2026, 23/11/2026, 2/11/2026, and 26/10/2026 entries
+  in the existing weekly-update structure.
+
 ## 2026-07-27
 
 - Rewrote the weekly update body text in `src/data/home-weekly-update.md`

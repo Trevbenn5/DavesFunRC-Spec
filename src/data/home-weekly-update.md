@@ -1,5 +1,15 @@
 # What's Dave working on this week?
 
+8/12/2026
+
+I’m nearly finished my 3D-printed Lark camera plane project and hope to publish a video of this within a week, all going well.  I’m happy with my final wing design and construction and am currently carrying out outdoor and indoor flight tests.
+
+Last Saturday I did buy first (supervised) flight at VARMS with my FunCub, using my new Zorro 4-in-1 transmitter.  All went well and I didn’t crash.  After a bit more practice I plan to sit for my Bronze Wings, which will allow me to fly unsupervised.
+
+I’ve had a query from one of my viewers about making the Mosquito Bomber model available online.  So I will prioritise this for my next project, over the Xmas Break.
+
+That’s it for this week - happy flying!
+
 2/12/2026
 
 I’ve now made some significant progress with my all 3D-printed Lark, camera plane!  After disappointing indoor testing last week, I’ve done successful park flying tests with my latest wing, after adding some dihedral.  This week I plan to test it indoors and finalise the plane and make the design available on cults3.com.
@@ -27,5 +37,17 @@ I’ve just flight tested the updated Lark 3D printed plane in the park, using b
 This plane features sliding catches to remove the wing, and a clip on hatch to hold the battery in place.  Once I’m happy with the weight and performance, I’ll publish a video on it and make the design available.
 
 I’m off to China for a short visit this week - I hope to visit the DJI and Bambu flagship stores while I’m over there.  I have so much stuff made in China, it will be good to see it with my own eyes.  I’ll report on how that goes.
+
+That’s it for this week - happy flying!
+
+26/10/2026
+
+This last week I’ve been focusing on my new all-3D printed Lark RC plane.  This one is designed to carry a RunCam Pro camera and had a foam wing.  I’m now developing and testing a 3D-printed wing, so no foam parts will be needed.  I’ve developed a LW PLA wing using Gyroid infill and one using Spiral Vase mode.  The latter gives a smoother finish, but has some issues.  I will flight test both versions. I plan to release a video on this shortly.
+
+After four years, my YouTube channel is approaching 1000 subscribers!  I’ll be releasing a video shortly to celebrate this achievement.
+
+I’m also working on my MKVI Chaotix 3D flyer, which flies, but is a little heavy for my liking.
+
+In the future, I’ll develop a new version of the Mosquito bomber, which will have retractable undercarriage.
 
 That’s it for this week - happy flying!
