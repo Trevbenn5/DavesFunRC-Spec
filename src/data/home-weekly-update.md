@@ -1,5 +1,21 @@
 # What's Dave working on this week?
 
+19/12/2026
+
+Well its nearly the end of another year… I haven’t achieved all of my goals for this year, but I’m OK with that.  I was hoping to have my Lark 3D project done and dusted by now and be well into my Mosquito update project.  I also wanted to have my outdoor Bronze Wings by now, but life…. I’m OK with that.
+
+The Lark 3D project - I went down a rabbit hole with the NASA designed aerofoil… after several versions that flew OK outdoors but lousy indoors, I looked at some aerofoils provided by the FliteTest YouTubers. I came to realised that my aerofoil design was flawed and was the equivalent of both flaps up!  My original basic aerofoil worked OK - I just wanted to slow it down.  So I’ve now adopted a much better shape which I’m sure will fly better.  The glue is drying on the 8th(?) version of this plane and plan to test it outdoors on Monday.
+
+With this version, I’ve been experimenting with a higher temperature LW PLA and lower flow rate as recommended by Troy Mcmillan.  I’ve managed to get the new wing down to 33g, which is quite a bit higher than the 40g version before.  Will be interesting to see how robust it is.
+
+Indoor Aviation has finished for 2026 and I’ve posted a video from the Waverley windup for the year.  So will have to wait till early January to test the new Lark indoors.
+
+On the Mullum Mullum final day, I got to fly my original Mosquito and my Canberra bombers indoors.
+
+I have made a start on redesigning the Mosquito Bomber - the fuselage is done and I’m now working on the nacelles - the tricky part.
+
+That’s it for this week - Happy Holidays and happy flying!
+
 8/12/2026
 
 I’m nearly finished my 3D-printed Lark camera plane project and hope to publish a video of this within a week, all going well.  I’m happy with my final wing design and construction and am currently carrying out outdoor and indoor flight tests.
@@ -37,17 +53,5 @@ I’ve just flight tested the updated Lark 3D printed plane in the park, using b
 This plane features sliding catches to remove the wing, and a clip on hatch to hold the battery in place.  Once I’m happy with the weight and performance, I’ll publish a video on it and make the design available.
 
 I’m off to China for a short visit this week - I hope to visit the DJI and Bambu flagship stores while I’m over there.  I have so much stuff made in China, it will be good to see it with my own eyes.  I’ll report on how that goes.
-
-That’s it for this week - happy flying!
-
-26/10/2026
-
-This last week I’ve been focusing on my new all-3D printed Lark RC plane.  This one is designed to carry a RunCam Pro camera and had a foam wing.  I’m now developing and testing a 3D-printed wing, so no foam parts will be needed.  I’ve developed a LW PLA wing using Gyroid infill and one using Spiral Vase mode.  The latter gives a smoother finish, but has some issues.  I will flight test both versions. I plan to release a video on this shortly.
-
-After four years, my YouTube channel is approaching 1000 subscribers!  I’ll be releasing a video shortly to celebrate this achievement.
-
-I’m also working on my MKVI Chaotix 3D flyer, which flies, but is a little heavy for my liking.
-
-In the future, I’ll develop a new version of the Mosquito bomber, which will have retractable undercarriage.
 
 That’s it for this week - happy flying!
