@@ -16,6 +16,7 @@
 - [RCGroups](https://www.rcgroups.com) — Large community forum covering every corner of the RC hobby.
 - [Flite Test](https://www.flitetest.com) — Foam-board build plans, tutorials and reviews.
 - [Flying Site Guide Victoria](https://siteguide.org.au/Map?mapType=terrain&type=open&ll=-38.4577,144.9863&spn=0.1507,0.1175) — Paragliding Sites and Weather Conditions in Victoria.
+- [3DPNF.com](https://3dpnf.com/designer/trevbenn) — It is a free catalogue of more than 1,400 printable RC planes and helicopters from more than 400 designers and studios. Pick your printer size and see what fits. Built one of mine? Leave a note on its page: how it printed and how it flies.
 
 ## Flying Clubs
 

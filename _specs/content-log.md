@@ -87,3 +87,9 @@ sub-bullets under one entry.
   `src/assets/read/Bronco Pattern.jpg` thumbnail (the cover image of the
   linked YouTube build video). Picked up automatically by the existing
   Read article glob; no code change.
+
+## 2026-12-30
+
+- Added a "3DPNF.com" link (`https://3dpnf.com/designer/trevbenn`) with a
+  descriptive note to the "Useful Websites" category in
+  `src/data/references.md`. No code change.
