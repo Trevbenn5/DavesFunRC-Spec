@@ -10,11 +10,11 @@ Happy New Year to all and happy flying!
 
 19/12/2026
 
-Well its nearly the end of another year… I haven’t achieved all of my goals for this year, but I’m OK with that.  I was hoping to have my Lark 3D project done and dusted by now and be well into my Mosquito update project.  I also wanted to have my outdoor Bronze Wings by now, but life…. I’m OK with that.
+Well it’s nearly the end of another year… I haven’t achieved all of my goals for this year, but I’m OK with that.  I was hoping to have my Lark 3D project done and dusted by now and be well into my Mosquito update project.  I also wanted to have my outdoor Bronze Wings by now, but life…. I’m OK with that.
 
-The Lark 3D project - I went down a rabbit hole with the NASA designed aerofoil… after several versions that flew OK outdoors but lousy indoors, I looked at some aerofoils provided by the FliteTest YouTubers. I came to realised that my aerofoil design was flawed and was the equivalent of both flaps up!  My original basic aerofoil worked OK - I just wanted to slow it down.  So I’ve now adopted a much better shape which I’m sure will fly better.  The glue is drying on the 8th(?) version of this plane and plan to test it outdoors on Monday.
+The Lark 3D project - I went down a rabbit hole with the NASA designed aerofoil… after several versions that flew OK outdoors but lousy indoors, I looked at some aerofoils provided by the FliteTest YouTubers. I came to realise that my aerofoil design was flawed and was the equivalent of both flaps up!  My original basic aerofoil worked OK - I just wanted to slow it down.  So I’ve now adopted a much better shape which I’m sure will fly better.  The glue is drying on the 8th(?) version of this plane and plan to test it outdoors on Monday.
 
-With this version, I’ve been experimenting with a higher temperature LW PLA and lower flow rate as recommended by Troy Mcmillan.  I’ve managed to get the new wing down to 33g, which is quite a bit higher than the 40g version before.  Will be interesting to see how robust it is.
+With this version, I’ve been experimenting with a higher temperature LW PLA and lower flow rate as recommended by Troy Mcmillan.  I’ve managed to get the new wing down to 33g, which is quite a bit lighter than the 40g version before.  Will be interesting to see how robust it is.
 
 Indoor Aviation has finished for 2026 and I’ve posted a video from the Waverley windup for the year.  So will have to wait till early January to test the new Lark indoors.
 
@@ -28,7 +28,7 @@ That’s it for this week - Happy Holidays and happy flying!
 
 I’m nearly finished my 3D-printed Lark camera plane project and hope to publish a video of this within a week, all going well.  I’m happy with my final wing design and construction and am currently carrying out outdoor and indoor flight tests.
 
-Last Saturday I did buy first (supervised) flight at VARMS with my FunCub, using my new Zorro 4-in-1 transmitter.  All went well and I didn’t crash.  After a bit more practice I plan to sit for my Bronze Wings, which will allow me to fly unsupervised.
+Last Saturday I did my first (supervised) flight at VARMS with my FunCub, using my new Zorro 4-in-1 transmitter.  All went well and I didn’t crash.  After a bit more practice I plan to sit for my Bronze Wings, which will allow me to fly unsupervised.
 
 I’ve had a query from one of my viewers about making the Mosquito Bomber model available online.  So I will prioritise this for my next project, over the Xmas Break.
 
@@ -38,7 +38,7 @@ That’s it for this week - happy flying!
 
 I’ve now made some significant progress with my all 3D-printed Lark, camera plane!  After disappointing indoor testing last week, I’ve done successful park flying tests with my latest wing, after adding some dihedral.  This week I plan to test it indoors and finalise the plane and make the design available on cults3.com.
 
-I’ve also done some testing with an experiment low speed, high lifting wing, based on a Nasa designed aerofoil.  I’ve built a whole new Lark based on this wing and plan to test it this week as well.
+I’ve also done some testing with an experimental low speed, high lifting wing, based on a Nasa designed aerofoil.  I’ve built a whole new Lark based on this wing and plan to test it this week as well.
 
 I now have a Zorro 4-in-1 multi-protocol transmitter, which I intend to use for my out door planes.  I’ve been learning how to set this up and have onboarded most of my larger planes.  I’ve tested it in the park with my little F949 rc plane and it works fine.  Unfortunately the 18350 batteries that I ordered for it were the 40mm version, with a USB socket, not the 35mm ones the TX required.  So I’m running it on a 2S LIPO until my new batteries arrive.
 

@@ -97,3 +97,5 @@ sub-bullets under one entry.
   (Home Page Weekly Update feature) — added the 29/12/2026 update, kept
   the 19/12/2026, 8/12/2026 and 2/12/2026 entries, and removed the
   23/11/2026 and 2/11/2026 entries. No structural change.
+- Fixed five typos in the 19/12/2026, 8/12/2026 and 2/12/2026 entries of
+  `src/data/home-weekly-update.md`.
